@@ -1,0 +1,14 @@
+source_id,claim,publisher,published_at,retrieved_at,region,metric,value,unit,evidence_grade,confidence,url,notes
+S001,GB200 NVL72包含36 Grace CPU和72 Blackwell GPU,NVIDIA,,2026-11-06,Global,system configuration,36 CPU + 72 GPU,configuration,A,high,https://www.nvidia.com/en-us/data-center/gb200-nvl72/,官方产品页
+S002,DGX GB机架包含计算托盘/电源层/母线/液冷歧管,NVIDIA,,2026-11-06,Global,rack architecture,qualitative,,A,high,https://docs.nvidia.com/dgx/dgxgb200-user-guide/dgxgb200-user-guide.pdf,官方用户指南
+S003,MI350X/MI355X/MI350P功耗,AMD,,2026-11-06,Global,GPU power,1000/1400/600 W,W,A,high,https://rocmdocs.amd.com/en/latest/reference/gpu-arch/mi350.html,MI350P可配置450W
+S004,TI多相方案面向CPU/GPU/ASIC/FPGA与数据中心,Texas Instruments,,2026-11-06,Global,application scope,qualitative,,A,high,https://www.ti.com/applications/data-center/compute/overview.html,产品与应用页
+S005,TI展示最高90A级智能功率级,Texas Instruments,,2026-11-06,Global,power stage current,90,A,A,high,https://www.ti.com/product-category/power-management/multiphase.html,峰值/连续条件需按具体料号核对
+S006,MPS数字多相控制器支持高电流和PMBus,Monolithic Power Systems,,2026-11-06,Global,controller capability,qualitative,,A,high,https://www.monolithicpower.com/en/learning/resources/powering-datacenters-with-digital-multi-phase-controllers,应用文章
+S007,TDM22544D为双相140A模块并面向AI加速卡,Infineon,,2026-11-06,Global,power module current,140,A,A,high,https://www.infineon.com/part/TDM22544D,峰值/热管理条件需按数据表核对
+S008,Renesas多相方案覆盖Intel/AMD接口与SPS,Renesas,,2026-11-06,Global,protocol/application,qualitative,,A,high,https://www.renesas.com/en/products/power-management/multi-phase-power,产品与应用页
+S009,2025年中国AI产业规模超过1.2万亿元,CAICT via State Council,,2026-11-06,China,AI industry size,>1.2,trillion CNY,A,medium,https://english.www.gov.cn/archive/statistics/202608/04/content_WS6a71a1d2c6d00ca5f9a0c894.html,不等于PMIC市场
+S010,Omdia列出Power Semiconductors in Data Centers Database 2026,Omdia,,2026-11-06,Global,source availability,listed database,,B,medium,https://omdia.tech.informa.com/advance-your-business/semiconductors/power-semiconductor-intelligence-service,公开页未披露完整数值
+M001,全球AI/HPC加速器卡出货规划区间,Internal model,2025 baseline,2026-11-06,Global,accelerator shipments,2.5m/3.5m/5.0m,units,Model,low,,待用付费数据库或客户数据校准
+M002,单卡板级PMIC内容规划区间,Internal model,2025 baseline,2026-11-06,Global,PMIC content,$20/$35/$60,USD/card,Model,low,,不含PSU/冷却/PCB
+M003,中国部署比例规划区间,Internal model,2025 baseline,2026-11-06,China,share of global,15%/20%/25%,percent,Model,low,,不得当作公开统计
